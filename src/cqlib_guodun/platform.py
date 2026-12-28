@@ -248,7 +248,7 @@ class GuodunPlatform:
         self,
         exp_id: str,
         *,
-        shots: int = 12000,
+        shots: int = 1024,
         verify: bool = True,
         device_name: str = "",
     ) -> TaskHandle:

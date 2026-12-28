@@ -56,7 +56,7 @@ class GuodunBackend:
     def run(
         self,
         circuits: Any | Sequence[Any],
-        shots: int = 12000,
+        shots: int = 1024,
         *,
         verify: bool = True,
         name: str = "",

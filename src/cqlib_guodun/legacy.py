@@ -103,7 +103,7 @@ class GuoDunPlatform:
         ).id
 
     def run_experiment(
-        self, exp_id: str, num_shots: int = 12000, is_verify: bool = True
+        self, exp_id: str, num_shots: int = 1024, is_verify: bool = True
     ) -> list[str]:
         return self._platform.run_experiment(
             str(exp_id),
@@ -118,7 +118,7 @@ class GuoDunPlatform:
         exp_name: str = "",
         parameters: Sequence[Sequence[str]] | None = None,
         values: Sequence[Sequence[float | int]] | None = None,
-        num_shots: int = 12000,
+        num_shots: int = 1024,
         lab_id: str | None = None,
         exp_id: str | None = None,
         language: QuantumLanguage | str = QuantumLanguage.QCIS,
