@@ -27,7 +27,7 @@ from .platform import GuodunPlatform
 from .task import CalibrationMode, ResultDataType, TaskHandle
 from .waveform import WaveformHandle
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "DeviceStatus",

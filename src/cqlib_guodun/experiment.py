@@ -24,7 +24,7 @@ class Experiment:
     device_name: str
     _platform: "GuodunPlatform" = field(repr=False)
 
-    def run(self, shots: int = 12000, verify: bool = True) -> "TaskHandle":
+    def run(self, shots: int = 1024, verify: bool = True) -> "TaskHandle":
         return self._platform.run_experiment(
             self.id,
             shots=shots,

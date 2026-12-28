@@ -84,7 +84,7 @@ def calibrate_probabilities(
                 ],
                 dtype=float,
             ) / determinant
-        inverse = np.kron(inverse, local_inverse)
+        inverse = np.kron(local_inverse, inverse)
 
     dimension = 1 << num_qubits
     measured = np.zeros(dimension, dtype=float)
